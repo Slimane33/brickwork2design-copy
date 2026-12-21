@@ -1,3 +1,6 @@
+This repository is a backup of https://github.com/teng10/brickwork2design
+It is not guaranteed to be up to date.
+
 # Brickwork approximate 2-designs
 
 The main result is
